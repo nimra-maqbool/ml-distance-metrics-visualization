@@ -1,0 +1,6 @@
+To run the File You need to install jupyter Notebook 
+then install all the packages of jupyter notebook espacially the matplotlib
+then open command window and write jupyter notebook it will open the window 
+choose the Assignment-1-ML file and open it and now you need to run the first portion in which I have made a graph of given points A,B,C,D,E
+after that run the second one which calculates the Required distances
+then run the last one to see the graphical representations of these distances from each points.
